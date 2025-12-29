@@ -40,6 +40,7 @@ Docker Compose
 
 # Check versions:
 docker --version
+
 docker-compose --version
 
 # Environment Variables
@@ -52,8 +53,8 @@ environment:
   MONGO_URI: mongodb://mongo:27017/mern_db
 
 # Run the Project Using Docker
-Clone the Repository
 git clone: https://github.com/Abilashakuruva/MERN_DOCKER_IMAGE
+
 cd MERN_DOCKER_IMAGE
 
 # Build & Start Containers
